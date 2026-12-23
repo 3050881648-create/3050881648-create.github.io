@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04211c"/>
+      <stop offset="42%" stop-color="#0c4638"/>
+      <stop offset="78%" stop-color="#177a5f"/>
+      <stop offset="100%" stop-color="#2fae82"/>
+    </linearGradient>
+    <linearGradient id="barA" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#b8f5d8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="barB" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffe9a8" stop-opacity="0.95"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe9a8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffe9a8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="city" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05251c"/>
+      <stop offset="100%" stop-color="#021410"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+
+  <!-- dotted data grid -->
+  <g fill="#d5fbe9" opacity="0.16">
+    <g id="row">
+      <circle cx="60" cy="60" r="2.4"/><circle cx="120" cy="60" r="2.4"/><circle cx="180" cy="60" r="2.4"/><circle cx="240" cy="60" r="2.4"/><circle cx="300" cy="60" r="2.4"/><circle cx="360" cy="60" r="2.4"/><circle cx="420" cy="60" r="2.4"/><circle cx="480" cy="60" r="2.4"/><circle cx="540" cy="60" r="2.4"/><circle cx="600" cy="60" r="2.4"/><circle cx="660" cy="60" r="2.4"/><circle cx="720" cy="60" r="2.4"/><circle cx="780" cy="60" r="2.4"/><circle cx="840" cy="60" r="2.4"/><circle cx="900" cy="60" r="2.4"/><circle cx="960" cy="60" r="2.4"/><circle cx="1020" cy="60" r="2.4"/><circle cx="1080" cy="60" r="2.4"/><circle cx="1140" cy="60" r="2.4"/>
+    </g>
+    <use href="#row" y="60"/><use href="#row" y="120"/><use href="#row" y="180"/>
+    <use href="#row" y="240"/><use href="#row" y="300"/><use href="#row" y="360"/>
+    <use href="#row" y="420"/><use href="#row" y="480"/><use href="#row" y="540"/>
+  </g>
+
+  <!-- soft glow -->
+  <circle cx="420" cy="380" r="360" fill="url(#glow)"/>
+
+  <!-- chart baseline -->
+  <line x1="80" y1="640" x2="720" y2="640" stroke="#d5fbe9" stroke-opacity="0.35" stroke-width="2"/>
+  <g stroke="#d5fbe9" stroke-opacity="0.12" stroke-width="1.5">
+    <line x1="80" y1="540" x2="720" y2="540"/>
+    <line x1="80" y1="440" x2="720" y2="440"/>
+    <line x1="80" y1="340" x2="720" y2="340"/>
+  </g>
+
+  <!-- bars -->
+  <g>
+    <rect x="104" y="560" width="52" height="80" rx="6" fill="url(#barA)"/>
+    <rect x="176" y="520" width="52" height="120" rx="6" fill="url(#barA)"/>
+    <rect x="248" y="574" width="52" height="66" rx="6" fill="url(#barA)"/>
+    <rect x="320" y="480" width="52" height="160" rx="6" fill="url(#barA)"/>
+    <rect x="392" y="430" width="52" height="210" rx="6" fill="url(#barA)"/>
+    <rect x="464" y="500" width="52" height="140" rx="6" fill="url(#barA)"/>
+    <rect x="536" y="384" width="52" height="256" rx="6" fill="url(#barB)"/>
+    <rect x="608" y="446" width="52" height="194" rx="6" fill="url(#barA)"/>
+  </g>
+
+  <!-- trend line -->
+  <g fill="none" stroke="#ffe9a8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130 542 L202 500 L274 548 L346 456 L418 404 L490 472 L562 356 L634 414"/>
+  </g>
+  <g fill="#fff6d6" stroke="#0c4638" stroke-width="3">
+    <circle cx="130" cy="542" r="8"/><circle cx="202" cy="500" r="8"/><circle cx="274" cy="548" r="8"/>
+    <circle cx="346" cy="456" r="8"/><circle cx="418" cy="404" r="8"/><circle cx="490" cy="472" r="8"/>
+    <circle cx="562" cy="356" r="10"/><circle cx="634" cy="414" r="8"/>
+  </g>
+
+  <!-- floating tag cards -->
+  <g transform="translate(78 150) rotate(-4)">
+    <rect width="190" height="58" rx="12" fill="#ffffff" fill-opacity="0.12"/>
+    <rect x="16" y="19" width="76" height="8" rx="4" fill="#d5fbe9" fill-opacity="0.75"/>
+    <rect x="16" y="35" width="128" height="8" rx="4" fill="#ffe9a8" fill-opacity="0.65"/>
+  </g>
+  <g transform="translate(520 132) rotate(3)">
+    <rect width="176" height="54" rx="12" fill="#ffffff" fill-opacity="0.10"/>
+    <circle cx="30" cy="27" r="11" fill="#ffe9a8" fill-opacity="0.85"/>
+    <rect x="52" y="17" width="96" height="8" rx="4" fill="#d5fbe9" fill-opacity="0.65"/>
+    <rect x="52" y="33" width="64" height="8" rx="4" fill="#d5fbe9" fill-opacity="0.4"/>
+  </g>
+
+  <!-- Lujiazui skyline silhouette -->
+  <g fill="url(#city)">
+    <!-- base blocks -->
+    <rect x="716" y="700" width="70" height="100"/>
+    <rect x="786" y="672" width="52" height="128"/>
+    <rect x="838" y="716" width="66" height="84"/>
+    <!-- Oriental Pearl -->
+    <path d="M918 800 L930 700 L942 800 Z"/>
+    <rect x="906" y="628" width="6" height="74"/>
+    <rect x="962" y="628" width="6" height="74"/>
+    <rect x="930" y="560" width="10" height="180"/>
+    <circle cx="935" cy="612" r="27"/>
+    <circle cx="935" cy="510" r="19"/>
+    <rect x="931" y="384" width="8" height="112"/>
+    <circle cx="935" cy="420" r="9"/>
+    <rect x="933" y="342" width="4" height="46"/>
+    <!-- Jin Mao -->
+    <path d="M1004 800 L1008 640 L1014 640 L1016 590 L1024 590 L1026 544 L1034 544 L1035 498 L1042 498 L1043 456 L1048 456 L1053 456 L1054 498 L1061 498 L1062 544 L1070 544 L1072 590 L1080 590 L1082 640 L1088 640 L1092 800 Z"/>
+    <!-- SWFC (bottle opener) -->
+    <path d="M1106 800 L1114 560 L1122 470 L1150 470 L1158 560 L1166 800 Z"/>
+    <rect x="1124" y="486" width="24" height="42" rx="4" fill="#2fae82" fill-opacity="0.55"/>
+    <!-- Shanghai Tower (twisting taper) -->
+    <path d="M1046 800 C 1052 660, 1062 520, 1086 380 L 1098 380 C 1118 520, 1128 660, 1132 800 Z" fill="#031c16"/>
+  </g>
+  <g fill="#ffe9a8" opacity="0.55">
+    <circle cx="935" cy="604" r="3"/><circle cx="927" cy="618" r="3"/><circle cx="944" cy="615" r="3"/>
+    <circle cx="935" cy="505" r="2.6"/><circle cx="941" cy="514" r="2.6"/>
+    <rect x="1044" y="690" width="7" height="10"/><rect x="1058" y="660" width="7" height="10"/><rect x="1040" y="624" width="7" height="10"/>
+    <rect x="1070" y="610" width="7" height="10"/><rect x="1064" y="560" width="7" height="10"/><rect x="1082" y="540" width="7" height="10"/>
+    <rect x="1132" y="620" width="7" height="10"/><rect x="1128" y="672" width="7" height="10"/>
+  </g>
+</svg>

@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06182b"/>
+      <stop offset="38%" stop-color="#0f3550"/>
+      <stop offset="62%" stop-color="#3f5f6e"/>
+      <stop offset="78%" stop-color="#d97b4f"/>
+      <stop offset="92%" stop-color="#f2b263"/>
+      <stop offset="100%" stop-color="#7a3b33"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff1b8" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#ffc65c" stop-opacity="0.65"/>
+      <stop offset="65%" stop-color="#ff9a4d" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ff9a4d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d3a4d"/>
+      <stop offset="100%" stop-color="#2a4252"/>
+    </linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1926"/>
+      <stop offset="100%" stop-color="#050d16"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d2a2c"/>
+      <stop offset="100%" stop-color="#0b1018"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0.0"/>
+      <stop offset="50%" stop-color="#ffd166" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffd166" stop-opacity="0.0"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#sky)"/>
+
+  <!-- sun -->
+  <circle cx="815" cy="560" r="300" fill="url(#sunGlow)"/>
+  <circle cx="815" cy="560" r="92" fill="#ffe29a" opacity="0.95"/>
+  <circle cx="815" cy="560" r="120" fill="none" stroke="#ffe29a" stroke-opacity="0.25" stroke-width="2"/>
+
+  <!-- soft clouds -->
+  <g fill="#ffe3b0" opacity="0.22" filter="url(#soft)">
+    <ellipse cx="300" cy="430" rx="190" ry="16"/>
+    <ellipse cx="520" cy="470" rx="240" ry="14"/>
+    <ellipse cx="990" cy="410" rx="170" ry="13"/>
+    <ellipse cx="150" cy="520" rx="150" ry="11"/>
+  </g>
+
+  <!-- circuit traces (phone repair / chip motif) -->
+  <g stroke="#9fe3ff" stroke-opacity="0.22" stroke-width="2" fill="none">
+    <path d="M70 92 H210 L250 132 H360"/>
+    <path d="M70 142 H170 L215 187 H330"/>
+    <path d="M1130 86 H1000 L960 126 H850"/>
+    <path d="M1130 140 H1020 L985 175 H900"/>
+    <path d="M420 70 V150 L460 190 V260"/>
+    <path d="M780 70 V140 L740 180 V240"/>
+  </g>
+  <g fill="#9fe3ff" fill-opacity="0.55">
+    <circle cx="360" cy="132" r="5"/><circle cx="330" cy="187" r="5"/>
+    <circle cx="850" cy="126" r="5"/><circle cx="900" cy="175" r="5"/>
+    <circle cx="460" cy="260" r="5"/><circle cx="740" cy="240" r="5"/>
+  </g>
+  <g fill="none" stroke="#9fe3ff" stroke-opacity="0.3" stroke-width="2">
+    <rect x="86" y="86" width="58" height="58" rx="8"/>
+    <rect x="1016" y="80" width="58" height="58" rx="8"/>
+  </g>
+  <g fill="#9fe3ff" fill-opacity="0.35">
+    <rect x="100" y="100" width="12" height="12" rx="2"/><rect x="118" y="100" width="12" height="12" rx="2"/>
+    <rect x="100" y="118" width="12" height="12" rx="2"/><rect x="118" y="118" width="12" height="12" rx="2"/>
+    <rect x="1030" y="94" width="12" height="12" rx="2"/><rect x="1048" y="94" width="12" height="12" rx="2"/>
+    <rect x="1030" y="112" width="12" height="12" rx="2"/><rect x="1048" y="112" width="12" height="12" rx="2"/>
+  </g>
+
+  <!-- far skyline -->
+  <g fill="url(#far)" opacity="0.85">
+    <rect x="-10" y="560" width="120" height="200"/>
+    <rect x="110" y="520" width="76" height="240"/>
+    <rect x="186" y="585" width="110" height="175"/>
+    <rect x="296" y="495" width="64" height="265"/>
+    <rect x="360" y="560" width="90" height="200"/>
+    <rect x="450" y="530" width="58" height="230"/>
+    <rect x="508" y="600" width="130" height="160"/>
+    <rect x="638" y="545" width="70" height="215"/>
+    <rect x="900" y="575" width="95" height="185"/>
+    <rect x="995" y="520" width="66" height="240"/>
+    <rect x="1061" y="560" width="120" height="200"/>
+    <rect x="1181" y="590" width="40" height="170"/>
+  </g>
+  <g stroke="url(#far)" stroke-width="4" opacity="0.85">
+    <line x1="328" y1="495" x2="328" y2="452"/>
+    <line x1="1028" y1="520" x2="1028" y2="470"/>
+    <line x1="148" y1="520" x2="148" y2="486"/>
+  </g>
+
+  <!-- gantry crane silhouette (container yard) -->
+  <g stroke="#081420" stroke-width="9" fill="none" opacity="0.95">
+    <path d="M120 690 V470 H360"/>
+    <path d="M190 690 L245 470"/>
+    <path d="M120 500 L200 500"/>
+    <path d="M300 470 V540"/>
+  </g>
+  <rect x="268" y="540" width="64" height="34" fill="#081420"/>
+
+  <!-- near skyline -->
+  <g fill="url(#near)">
+    <rect x="-20" y="640" width="150" height="180"/>
+    <rect x="130" y="600" width="88" height="220"/>
+    <rect x="218" y="655" width="140" height="165"/>
+    <rect x="358" y="585" width="70" height="235"/>
+    <rect x="428" y="640" width="118" height="180"/>
+    <rect x="546" y="610" width="86" height="210"/>
+    <rect x="632" y="665" width="150" height="155"/>
+    <rect x="782" y="630" width="80" height="190"/>
+    <rect x="862" y="600" width="110" height="220"/>
+    <rect x="972" y="650" width="140" height="170"/>
+    <rect x="1112" y="605" width="110" height="215"/>
+  </g>
+  <!-- lit windows -->
+  <g fill="#ffd166" opacity="0.65">
+    <rect x="150" y="626" width="10" height="14"/><rect x="172" y="626" width="10" height="14"/><rect x="150" y="654" width="10" height="14"/>
+    <rect x="376" y="610" width="10" height="14"/><rect x="398" y="610" width="10" height="14"/><rect x="376" y="640" width="10" height="14"/><rect x="398" y="668" width="10" height="14"/>
+    <rect x="566" y="636" width="10" height="14"/><rect x="590" y="636" width="10" height="14"/><rect x="566" y="664" width="10" height="14"/>
+    <rect x="886" y="626" width="10" height="14"/><rect x="910" y="626" width="10" height="14"/><rect x="934" y="656" width="10" height="14"/>
+    <rect x="1136" y="632" width="10" height="14"/><rect x="1160" y="660" width="10" height="14"/>
+    <rect x="250" y="682" width="10" height="14"/><rect x="276" y="682" width="10" height="14"/>
+  </g>
+  <g fill="#ffe9b0" opacity="0.35">
+    <rect x="476" y="668" width="10" height="14"/><rect x="500" y="696" width="10" height="14"/>
+    <rect x="812" y="656" width="10" height="14"/><rect x="1006" y="678" width="10" height="14"/>
+  </g>
+
+  <!-- ground -->
+  <rect x="0" y="760" width="1200" height="40" fill="url(#ground)"/>
+  <rect x="0" y="758" width="1200" height="4" fill="url(#beam)"/>
+</svg>
