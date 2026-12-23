@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b7a54"/>
+      <stop offset="55%" stop-color="#2f9e6e"/>
+      <stop offset="100%" stop-color="#15624a"/>
+    </linearGradient>
+    <radialGradient id="s" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbe3a6"/>
+      <stop offset="100%" stop-color="#d99a34"/>
+    </radialGradient>
+    <clipPath id="c"><circle cx="120" cy="120" r="120"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="240" height="240" fill="url(#g)"/>
+    <circle cx="182" cy="58" r="34" fill="url(#s)" opacity="0.95"/>
+    <path d="M0 196 C 46 172, 96 182, 132 196 C 168 210, 204 196, 240 178 L240 240 L0 240 Z" fill="#0c3d31" opacity="0.65"/>
+    <!-- open book -->
+    <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M58 158 C 82 142, 104 142, 120 154 C 136 142, 158 142, 182 158"/>
+      <path d="M58 158 V 104 C 82 88, 104 88, 120 100 C 136 88, 158 88, 182 104 V 158"/>
+      <path d="M120 100 V 154"/>
+    </g>
+    <g fill="none" stroke="#f4c56a" stroke-width="4" stroke-linecap="round">
+      <path d="M74 120 C 88 112, 100 112, 110 118"/>
+      <path d="M130 118 C 140 112, 152 112, 166 120"/>
+    </g>
+  </g>
+</svg>

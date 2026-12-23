@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0%" stop-color="#05231d"/>
+      <stop offset="42%" stop-color="#0c4034"/>
+      <stop offset="76%" stop-color="#14604c"/>
+      <stop offset="100%" stop-color="#1f7d63"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f6d68a" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#e0a83f" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#c98a2e" stop-opacity="0.75"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f3c56a" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#f3c56a" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#f3c56a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0c4034"/>
+      <stop offset="100%" stop-color="#09322a"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#082b25"/>
+      <stop offset="100%" stop-color="#061f1a"/>
+    </linearGradient>
+    <linearGradient id="hill3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#051915"/>
+      <stop offset="100%" stop-color="#03110e"/>
+    </linearGradient>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#d5f3e3" fill-opacity="0.13"/>
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#dots)"/>
+
+  <!-- contour lines: gentle flowing curves -->
+  <g fill="none" stroke="#bfe6d2" stroke-opacity="0.10" stroke-width="2">
+    <path d="M-40 250 C 320 150, 620 330, 980 240 S 1620 130, 1960 230"/>
+    <path d="M-40 330 C 340 230, 650 400, 1000 320 S 1640 210, 1960 310"/>
+    <path d="M-40 410 C 350 320, 680 470, 1030 400 S 1660 300, 1960 390"/>
+    <path d="M-40 500 C 360 420, 700 540, 1060 480 S 1680 400, 1960 480"/>
+  </g>
+
+  <!-- warm glow + sun -->
+  <circle cx="1520" cy="330" r="460" fill="url(#glow)"/>
+  <circle cx="1520" cy="330" r="196" fill="none" stroke="#f0c36a" stroke-opacity="0.35" stroke-width="3"/>
+  <circle cx="1520" cy="330" r="168" fill="url(#sun)"/>
+  <g fill="none" stroke="#f6d68a" stroke-opacity="0.45" stroke-width="2.5">
+    <path d="M1520 86 V 130"/><path d="M1520 530 V 574"/>
+    <path d="M1276 330 H 1320"/><path d="M1720 330 H 1764"/>
+    <path d="M1348 158 L 1378 188"/><path d="M1662 472 L 1692 502"/>
+    <path d="M1692 158 L 1662 188"/><path d="M1378 472 L 1348 502"/>
+  </g>
+
+  <!-- distant mountains -->
+  <path d="M0 690 C 220 610, 420 640, 640 690 C 860 740, 1080 640, 1320 650 C 1520 658, 1720 700, 1920 660 L1920 1080 L0 1080 Z" fill="url(#hill1)" opacity="0.85"/>
+  <path d="M0 790 C 260 720, 520 760, 760 800 C 1010 842, 1220 740, 1460 760 C 1660 776, 1800 812, 1920 790 L1920 1080 L0 1080 Z" fill="url(#hill2)"/>
+  <path d="M0 900 C 300 840, 560 880, 860 920 C 1120 954, 1400 880, 1680 900 C 1780 906, 1860 920, 1920 916 L1920 1080 L0 1080 Z" fill="url(#hill3)"/>
+  <!-- golden ridge accents -->
+  <g fill="none" stroke="#e6b455" stroke-opacity="0.35" stroke-width="2.5">
+    <path d="M0 690 C 220 610, 420 640, 640 690 C 860 740, 1080 640, 1320 650 C 1520 658, 1720 700, 1920 660"/>
+    <path d="M0 900 C 300 840, 560 880, 860 920 C 1120 954, 1400 880, 1680 900 C 1780 906, 1860 920, 1920 916"/>
+  </g>
+</svg>
